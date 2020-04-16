@@ -1,1 +1,1 @@
-Welcome to the a-3181-core-punch-a-clock-api wiki!
+https://github.com/nakanakaShot/a-3181-core-punch-a-clock-api/wiki/%E6%9C%AC%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8BIntelliJ%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3
