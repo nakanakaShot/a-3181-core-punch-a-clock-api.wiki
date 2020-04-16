@@ -9,7 +9,9 @@
 
 # 導入後の設定やルール
 ## lombok
-特にありません
+インストール後、
+File -> Settings -> Build,Excution,Depoyment -> Compiler -> Annotaion Proccessors
+を開いて、Enable annotation proccessingをチェックしてください
 
 ## Save Actions
 インストール後、
