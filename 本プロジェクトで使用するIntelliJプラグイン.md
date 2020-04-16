@@ -2,9 +2,15 @@
 本プロジェクトはIntelliJを使用し、下記プラグイン導入を推奨しています
 
 # 導入プラグイン
+- lombok
 - Save Actions
+- Findbugs
+- Checkstyle
 
 # 導入後の設定やルール
+## lombok
+特にありません
+
 ## Save Actions
 インストール後、
 File -> Settings -> Other Settings -> Save Actions
@@ -12,3 +18,19 @@ File -> Settings -> Other Settings -> Save Actions
 - Activate save actions on save (before saving earch file, performs the configured actions below)
 - Optimize imports
 - Reformat file
+
+## Findbugs
+gradle build実行時に自動的にチェックが入るように設定していますので、取り立ててマストの設定はありません。
+
+事前に手元で確認したい場合は、二つ方法があります。
+
+- 確認対象のパッケージやファイルを右クリック -> Analyze -> Analyze Code
+- IntelliJのGradle画面の「Tasks」からcheckを実行
+
+## Checkstyle
+gradle build実行時に自動的にチェックが入るように設定していますので、取り立ててマストの設定はありません。
+
+事前に手元で確認したい場合は、二つ方法があります。
+
+- IntelliJのgit commit画面 -> before commits のScan with checkstyleをチェックしておくと自動的にチェックがかかる
+- IntelliJのGradle画面の「Tasks」からcheckを実行
