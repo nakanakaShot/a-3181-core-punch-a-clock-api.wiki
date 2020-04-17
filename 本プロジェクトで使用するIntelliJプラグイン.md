@@ -2,13 +2,13 @@
 本プロジェクトはIntelliJを使用し、下記プラグイン導入を推奨しています
 
 # 導入プラグイン
-- lombok
+- Lombok
 - Save Actions
-- Findbugs
-- Checkstyle
+- OAPlug-FindBugs
+- CheckStyle-IDEA
 
 # 導入後の設定やルール
-## lombok
+## Lombok
 インストール後、
 File -> Settings -> Build,Excution,Depoyment -> Compiler -> Annotaion Proccessors
 を開いて、Enable annotation proccessingをチェックしてください
@@ -21,7 +21,7 @@ File -> Settings -> Other Settings -> Save Actions
 - Optimize imports
 - Reformat file
 
-## Findbugs
+## OAPlug-FindBugs
 gradle build実行時に自動的にチェックが入るように設定していますので、取り立ててマストの設定はありません。
 
 事前に手元で確認したい場合は、二つ方法があります。
@@ -29,7 +29,7 @@ gradle build実行時に自動的にチェックが入るように設定して�
 - 確認対象のパッケージやファイルを右クリック -> Analyze -> Analyze Code
 - IntelliJのGradle画面の「Tasks」からcheckを実行
 
-## Checkstyle
+## CheckStyle-IDEA
 gradle build実行時に自動的にチェックが入るように設定していますので、取り立ててマストの設定はありません。
 
 事前に手元で確認したい場合は、二つ方法があります。
