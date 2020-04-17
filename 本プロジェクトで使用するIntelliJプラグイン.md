@@ -2,9 +2,9 @@
 本プロジェクトはIntelliJを使用し、下記プラグイン導入を推奨しています
 
 # 導入プラグイン
-- Lombok
-- Save Actions
-- OAPlug-FindBugs
+- [Lombok](https://plugins.jetbrains.com/plugin/6317-lombok)
+- [Save Actions](https://plugins.jetbrains.com/plugin/7642-save-actions)
+- [QAPlug-FindBugs](https://plugins.jetbrains.com/plugin/4597-qaplug--findbugs)
 - [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea)
 
 # 導入後の設定やルール
@@ -21,7 +21,7 @@ File -> Settings -> Other Settings -> Save Actions
 - Optimize imports
 - Reformat file
 
-## OAPlug-FindBugs
+## QAPlug-FindBugs
 gradle build実行時に自動的にチェックが入るように設定していますので、取り立ててマストの設定はありません。
 
 事前に手元で確認したい場合は、二つ方法があります。
