@@ -5,7 +5,7 @@
 - Lombok
 - Save Actions
 - OAPlug-FindBugs
-- CheckStyle-IDEA
+- [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea)
 
 # 導入後の設定やルール
 ## Lombok
